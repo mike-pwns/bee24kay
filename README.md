@@ -1,4 +1,6 @@
-# BEE24KAY (2024)
+**note:** this project is part of my 'carryover' projects, meaning they were written a while ago. I just sanitized this project and put it on this public GitHub profile. Point is, this README may not be as detailed or accurate as from my contemporary projects. 
+
+# BEE24KAY (WINTER 2024, CARRIED OVER WINTER 2026)
 This was my first time learning android studio, and I based it on a game I used to play a lot with my friend: быки и коровы (bulls and cows). Essentially like worldle but with a multi-digit number: where bulls is the green (right digit right location) and cows are orange (right digit, wrong location).
 
 ## tech stack
